@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I made too much soup again, come over, and bring that nice boy from the pharmacy, he has kind eyes and a car."
+TEXT = "Your grandfather proposed by text too, he just called it a telegram and I still made him wait three days."
 
 
 def main():
